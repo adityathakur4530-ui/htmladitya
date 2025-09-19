@@ -7,7 +7,7 @@ const Hero = () => {
         <h1>Secure, Transparent & Trustworthy<br /> Voting <span className="span-color">with Blockchain</span></h1>
         <p>Revolutionizing elections with decentralization and trustless technology.</p>
         <div className="hero-buttons">
-          <a href="#cta" className="btn btn-primary">Get Started</a>
+          <a href="#cta" className="btn btn-primary">Get started</a>
           <a href="#solution" className="btn btn-secondary">Request Demo</a>
         </div>
       </div>
